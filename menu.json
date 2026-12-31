@@ -1,0 +1,32 @@
+{
+  "name": "Мои приложения",
+  "version": "1.0.0",
+  "style": "flat",
+  "headline": "МОИ ПРИЛОЖЕНИЯ",
+  "menu": [
+    {
+      "id": "lampa",
+      "label": "LAMPA UNCENSORED",
+      "icon": "movie",
+      "data": {
+        "name": "Lampa Uncensored",
+        "version": "1.0.0",
+        "ready": {
+          "action": "link:window:https://msx.benzac.de/?start=redirect:https://bylampa.online/msx/start.json"
+        }
+      }
+    },
+    {
+      "id": "zona",
+      "label": "ZONA",
+      "icon": "movie",
+      "data": {
+        "name": "Zona",
+        "version": "1.0.0",
+        "ready": {
+          "action": "link:window:https://msx.benzac.de/?start=redirect:https://m.zona.ms/msx/start.json"
+        }
+      }
+    }
+  ]
+}

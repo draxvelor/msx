@@ -1,0 +1,6 @@
+{
+  "name": "Мои приложения — Lampa и Zona",
+  "version": "1.0.0",
+  "parameter": "menu:https://YOUR-USERNAME.github.io/msx/data/menu.json",
+  "welcome": "none"
+}
